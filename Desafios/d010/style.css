@@ -1,0 +1,122 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+body {
+    background-color: #82D9A0;
+}
+
+header {
+    background-image: linear-gradient(to bottom,#3DD973 0%, #39BF68 0%, #22733F 50%, #1B5936 100%);
+    background-attachment: fixed;
+    padding: 10px;
+    margin: 0px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 2px 2px 4px 1px rgba(0, 0, 0, 0.432);
+}
+
+header > h1 {
+    font: normal 1.5em 'DIN alternate', sans-serif;
+    text-align: center;
+}
+
+header > p {
+    font: lighter 0.8em arial, sans-serif;
+    text-align: center;
+}
+
+nav > a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 18px;
+    font-size: 0.8em;
+    padding: 3px 1px 1px 0px;
+}
+
+main {
+    background-color: white;
+    padding: 10px;
+    margin: 0px 120px 10px 120px;
+    box-shadow: 4px 4px 9px 0px rgba(0, 0, 0, 0.403);
+}
+
+p {
+    font: normal 0.8em Helvetica, sans-serif;
+    text-align: left;
+    text-indent: 15px;
+}
+
+#p1 {
+    display: block;
+    margin-block-start: -1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+#t2 {
+    display: block;
+    margin-block-start: 0.4em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+h2 {
+    font-family: 'Audiowide', sans-serif;
+    font-size: 1.5em;
+    color: #1B5936;
+}
+
+h3 {
+    font-family: 'Audiowide', sans-serif;
+    font-size: 1.2em;
+    color: #1B5936;
+    font-weight: bolder;
+    background-image: linear-gradient(to bottom, white, #39BF68 100%);
+    background-attachment: fixed;
+}
+
+div {
+    padding: 0px 0px 0px 0px;
+    background-color: #82D9A0;
+    border-radius: 5px 5px 0px 0px;
+    box-shadow: 2px 2px 0px 2px rgba(0, 0, 0, 0.471);
+}
+
+.aprender {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 0.8em;
+    padding: 6px 1px 8px 0px;
+    background-color: #22733F;
+    border-radius: 5px;
+}
+
+.ultimo {
+    padding: 6px 1px 8px 0px;
+    background-color: white;
+    border-radius: 0px 0px 5px 5px;
+    box-shadow: 2px 2px 0px 2px rgba(0, 0, 0, 0.471);
+}
+
+footer {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 1em;
+    padding: 6px 1px 8px 0px;
+    background-color: #1B5936;
+
+}
+
+footer > p {
+    text-align: center;
+}
